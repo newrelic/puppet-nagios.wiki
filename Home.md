@@ -1,1 +1,1 @@
-Welcome to the puppet-nagios wiki! Hello from HackerOne!
+Welcome to the puppet-nagios wiki!
